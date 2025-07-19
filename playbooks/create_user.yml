@@ -1,0 +1,8 @@
+- name: Create a new user
+  hosts: all
+  become: true
+  tasks:
+    - name: Create a user named 'ansible_user'
+      user:
+        name: ansible_user
+        state: present
